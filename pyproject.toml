@@ -51,7 +51,7 @@ include = [
 
 [tool.setuptools.package-data]
 yapping = [
-    "templates/",
+    "templates/*",
 ]
 
 [tool.autoflake]
