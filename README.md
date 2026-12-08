@@ -77,6 +77,10 @@ pre-commit run --all-files
 
 ## Changelog
 
+## v1.6.0
+
+`yap init` works as expected, now.
+
 ## v1.5.0
 
 Sort dependencies case-insensitively.
