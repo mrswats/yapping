@@ -135,7 +135,10 @@ def add_optional_dependency(
     pyproject_filename: str, extra: str, *packages: str
 ) -> None:
     def _(pyproject_data: PyprojectData, *packages: str) -> PyprojectData:
-        dependencies = set(pyproject_data["project"]["optional-dependencies"][extra])
+
+        dependencies = set(
+            pyproject_data["project"]["optional-dependencies"].get(extra, [])
+        )
 
         for pkg in packages:
             dependencies.add(pkg)

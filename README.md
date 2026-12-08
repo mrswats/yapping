@@ -77,6 +77,10 @@ pre-commit run --all-files
 
 ## Changelog
 
+## v1.7.0
+
+`yapp add <dependency> --extra` does not fail if the dependency group does not exist.
+
 ## v1.6.0
 
 `yap init` works as expected, now.

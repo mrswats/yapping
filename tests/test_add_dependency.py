@@ -48,6 +48,16 @@ def test_add_optional_dependency_adds_dependency_to_optional_dependencies(setup_
     assert "foo" in data["project"]["optional-dependencies"]["test"]
 
 
+def test_add_optional_dependency_adds_dependency_to_extra_set(setup_file):
+    extra = "docs"
+    add_optional_dependency(setup_file, extra, "foo")
+
+    with open(setup_file, "rb") as fp:
+        data = tomllib.load(fp)
+
+    assert "foo" in data["project"]["optional-dependencies"][extra]
+
+
 def test_add_optional_dependency_adds_dependency_to_optional_dependencies_are_sorted(
     setup_file,
 ):
